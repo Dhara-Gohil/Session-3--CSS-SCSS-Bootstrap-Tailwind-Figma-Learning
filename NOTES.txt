@@ -5,58 +5,78 @@ CSS (Cascading Style Sheets) is used to style HTML elements.
 It separates content (HTML) from design (CSS).
 
 CSS can be added in three ways:
-Inline style (<div style="color:red;">)
-Internal style (<style> in <head>)
-External style (<link rel="stylesheet" href="style.css">)
+
+* Inline style (<div style="color:red;">)
+* Internal style (<style> in <head>)
+* External style (<link rel="stylesheet" href="style.css">)
 
 CSS Basics
-Syntax: selector { property: value; }
-Comments: /* This is a comment */
-Errors: Missed semicolons or braces break styling
-Colors: Named colors, HEX, RGB, RGBA, HSL, HSLA
-Backgrounds: Colors, images, gradients, multiple backgrounds
-Borders & Rounded Corners: border, border-radius
-Margin & Padding: Spacing outside/inside the element
-Box Model: content + padding + border + margin
-Outline: Visible outline outside border
-Typography & Tex
-Fonts: font-family, font-size, font-weight
-Text: text-align, text-transform, letter-spacing, line-height
-Links: a:hover, a:visited, a:active
-Icons: Can use <i> tags or font libraries
+
+ Syntax: selector { property: value; }
+
+ Comments: /* This is a comment */
+ Errors: Missed semicolons or braces break styling
+ Colors: Named colors, HEX, RGB, RGBA, HSL, HSLA
+ Backgrounds: Colors, images, gradients, multiple backgrounds
+ Borders & Rounded Corners: border, border-radius
+ Margin & Padding: Spacing outside/inside the element
+ Box Model: content + padding + border + margin
+ Outline: Visible outline outside border
+ Typography & Text
+
+   Fonts: font-family, font-size, font-weight
+   Text: text-align, text-transform, letter-spacing, line-height
+ Links: a:hover, a:visited, a:active
+ Icons: Can use <i> tags or font libraries
 
 CSS Layout
-Display: block, inline, inline-block, none
-Width/Height: width, height, max-width, min-width
-Position: static, relative, absolute, fixed, sticky
-Z-index: Stacking order
-Overflow: visible, hidden, scroll, auto
-Float: Left/Right positioning (mostly replaced by Flex/Grid)
-Flexbox: display: flex, flex-direction, justify-content, align-items, flex-wrap
-Grid: display: grid, grid-template-columns/rows, grid-gap, grid-area
-Responsive Design: Media Queries @media (max-width: 768px) { ... }
+
+ Display: block, inline, inline-block, none
+ Width/Height: width, height, max-width, min-width
+ Position: static, relative, absolute, fixed, sticky
+ Z-index: Stacking order
+ Overflow: visible, hidden, scroll, auto
+ Float: Left/Right positioning (mostly replaced by Flex/Grid)
+ Flexbox: display: flex, flex-direction, justify-content, align-items, flex-wrap
+ Grid: display: grid, grid-template-columns/rows, grid-gap, grid-area
+ Responsive Design: Media Queries @media (max-width: 768px) { ... }
 
 CSS Units: px, em, rem, %, vh, vw, fr
 
 Advanced CSS
-Pseudo-classes: :hover, :focus, :first-child, :nth-child()
-Pseudo-elements: ::after, ::before, ::first-letter
-Opacity: opacity: 0.5;
-Transitions: transition: all 0.3s ease;
-Transforms: rotate(), scale(), translate(), skew()
-Animations: @keyframes, animation-name, animation-duration, animation-iteration-count
-Variables: :root { --primary: #6a11cb; } and var(--primary)
-Math Functions: calc(100% - 20px)
-Specificity & !important: Determines which CSS rule is applied
+
+ Pseudo-classes: :hover, :focus, :first-child, :nth-child()
+ Pseudo-elements: ::after, ::before, ::first-letter
+ Opacity: opacity: 0.5;
+ Transitions: transition: all 0.3s ease;
+ Transforms: rotate(), scale(), translate(), skew()
+ Animations: @keyframes, animation-name, animation-duration, animation-iteration-count
+ Variables: :root { --primary: #6a11cb; } and var(--primary)
+ Math Functions: calc(100% - 20px)
+ Specificity & !important: Determines which CSS rule is applied
 
 CSS Components
-Navigation Bars: Flex/grid-based horizontal menus
-Dropdowns: position: absolute + hover or JS toggle
-Cards: Box shadow, border-radius, pseudo-elements for decoration
-Forms: Inputs, textareas, buttons; Attribute selectors [required], [type="email"]; Validation styles :focus, :invalid, :valid
-Tables: border-collapse, th/td styling, striped rows
-Image Galleries: Grid/flex layout, object-fit, hover effects
-Buttons: Hover/active transitions
-Pagination & Counters: Styled buttons or number badges
-Accessibility: ARIA labels, visually hidden text .sr-only
 
+ Navigation Bars: Flex/grid-based horizontal menus
+ Dropdowns: position: absolute + hover or JS toggle
+ Cards: Box shadow, border-radius, pseudo-elements for decoration
+ Forms: Inputs, textareas, buttons; Attribute selectors [required], [type="email"]; Validation styles :focus, :invalid, :valid
+ Tables: border-collapse, th/td styling, striped rows
+ Image Galleries: Grid/flex layout, object-fit, hover effects
+ Buttons: Hover/active transitions
+ Pagination & Counters: Styled buttons or number badges
+
+ Accessibility: ARIA labels, visually hidden text .sr-only
+
+SCSS Basics
+
+ SCSS is a CSS preprocessor that adds extra features to CSS
+ Variables: $primary-color: #3498db;
+ Nesting: Nest selectors inside one another for readability
+ Mixins: @mixin name { ... } to reuse styles
+ Extend/Inheritance: %placeholder {} + @extend %placeholder
+ Functions: @function name($param) { @return ...; }
+ Modules: @use "sass:color"; for color functions, @use "sass:math"; for math functions
+ Partials: _filename.scss and @use 'filename'; for modular CSS
+ Operators: +, -, , / and color adjustments like color.adjust($color, $lightness: -10%)
+ Compilation: SCSS must be compiled to CSS using sass style.scss style.css or --watch

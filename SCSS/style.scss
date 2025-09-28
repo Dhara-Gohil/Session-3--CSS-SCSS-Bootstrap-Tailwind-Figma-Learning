@@ -1,0 +1,87 @@
+// IMPORT MODULES
+
+@use "sass:color";
+@use "sass:math";
+
+// VARIABLES
+
+$primary-color: #3498db;
+$secondary-color: #2ecc71;
+$padding: 16px;
+$border-radius: 8px;
+
+// MIXINS
+
+@mixin card($bg-color: white) {
+  background-color: $bg-color;
+  padding: $padding;
+  border-radius: $border-radius;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+// HEADER (NESTING)
+
+.header {
+  background-color: $primary-color;
+  color: white;
+  padding: $padding;
+  text-align: center;
+
+  .nav {
+    margin-top: 10px;
+
+    a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+// EXTEND / INHERITANCE
+
+%button-style {
+  padding: 10px 20px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn {
+  @extend %button-style;
+  background-color: $secondary-color;
+  color: white;
+
+  &:hover {
+    background-color: color.adjust($secondary-color, $lightness: -10%);
+  }
+}
+
+// FUNCTION EXAMPLE
+
+@function double($n) {
+  @return math.$n * 2px;
+}
+
+// CARD
+
+.card {
+  @include card($bg-color: #f9f9f9);
+  width: 200px;
+  margin: 20px auto;
+  text-align: center;
+
+  h2 {
+    color: $primary-color;
+  }
+
+  p {
+    font-size: 16px;
+    color: color.adjust($primary-color, $lightness: -30%);
+  }
+}

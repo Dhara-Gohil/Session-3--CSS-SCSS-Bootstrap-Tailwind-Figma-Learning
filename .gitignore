@@ -1,0 +1,20 @@
+# Node.js dependencies
+node_modules/
+
+# Sass cache files
+.sass-cache/
+
+# Compiled CSS files (if you want to ignore them)
+style.css
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
