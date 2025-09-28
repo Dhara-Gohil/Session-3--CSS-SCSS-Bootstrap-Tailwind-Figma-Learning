@@ -1,0 +1,166 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #fafafa;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Header */
+.site-header {
+  background: linear-gradient(90deg, #673ab7, #3f51b5);
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+.site-header h1 {
+  margin-bottom: 10px;
+}
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.main-nav a {
+  color: #ffeb3b;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+.main-nav a:hover {
+  color: #fff;
+}
+
+/* Main Section */
+.main {
+  text-align: center;
+  padding: 50px 20px;
+  background: #e3f2fd;
+}
+.main h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.main p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+.action-btn {
+  background: #3f51b5;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+.action-btn:hover {
+  background: #673ab7;
+  transform: translateY(-3px);
+}
+
+/* Flexbox */
+.flex-showcase {
+  padding: 40px;
+  background: #f1f1f1;
+  text-align: center;
+}
+.flex-wrap {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+.flex-card {
+  background: #009688;
+  color: #fff;
+  padding: 25px;
+  width: 160px;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+.flex-card:hover {
+  transform: scale(1.1);
+}
+
+/* Grid */
+.grid-demo {
+  padding: 40px 20px;
+  text-align: center;
+}
+.grid-wrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+.grid-cell {
+  background: #ff5722;
+  color: #fff;
+  padding: 30px;
+  border-radius: 6px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* Form*/
+.form-box {
+  padding: 50px 20px;
+  background: #fffde7;
+}
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+form label {
+  font-weight: bold;
+  color: #444;
+}
+form input, form textarea {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+form input:focus, form textarea:focus {
+  border: 1px solid #3f51b5;
+  outline: none;
+}
+
+/* Animation */
+.moving-shape {
+  padding: 40px 20px;
+  text-align: center;
+}
+.circle-box {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #e91e63;
+  margin: 20px auto;
+  animation: floatAround 3s infinite alternate ease-in-out;
+}
+@keyframes floatAround {
+  from { transform: translateX(0); }
+  to { transform: translateX(200px) rotate(360deg); }
+}
+
+/* Footer */
+.site-footer {
+  background: #222;
+  color: #ddd;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
